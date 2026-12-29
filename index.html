@@ -2,9 +2,9 @@
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portfólio de Lucas Rodrigues</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Analista sênior de dados e planejamento, com foco em automação e IA. Projetos que você pode testar.">
+<meta name="description" content="Analista sênior de dados e planejamento. Projetos de orçamento, capacidade, headcount, faturamento e WFM, com simuladores.">
 <meta property="og:title" content="Portfólio de Lucas Rodrigues">
-<meta property="og:description" content="Analista sênior de dados e planejamento, com foco em automação e IA. Projetos que você pode testar.">
+<meta property="og:description" content="Analista sênior de dados e planejamento. Projetos de orçamento, capacidade, headcount, faturamento e WFM, com simuladores.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
 <style>
@@ -24,19 +24,94 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{o
 
 <style>
 .hero{padding-block:30px 26px}.top{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;margin-bottom:26px;font-weight:600}
-.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:var(--ink);display:inline-block;padding:10px 0}
+.id{font-weight:400;font-size:15px;color:var(--soft);line-height:1.35;padding:4px 0}.id b{display:block;font-size:24px;font-weight:800;color:var(--ink);line-height:1.2}.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:var(--ink);display:inline-block;padding:10px 0}
 .hg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 48px;align-items:end}.hg p{font-size:18px}
 @media(max-width:760px){.hg{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="w hero">
-  <div class="top"><span style="padding:4px 0;font-size:24px;font-weight:800">Lucas Rodrigues</span><nav aria-label="Seções"><a href="#monitor">Automação</a><a href="#recomendacoes">Recomendações</a><a href="#planejamento">Planejamento</a><a href="#ia">IA</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></nav></div>
-  <div class="hg"><h1>Analista sênior de dados e planejamento, com foco em automação</h1>
-  <p>Construo relatórios que se atualizam sozinhos, conferem o próprio dado e dizem onde olhar. São três projetos principais, e os dois primeiros você pode testar aqui.</p></div>
+  <div class="top"><span class="id"><b>Lucas Rodrigues</b>Analista sênior de dados e planejamento</span><nav aria-label="Seções"><a href="#projetos">Projetos</a><a href="#simulador">Simulador</a><a href="#recomendacoes">Recomendações</a><a href="#ia">IA</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></nav></div>
+  <div class="hg"><h1>Do volume previsto à fatura, um só processo de planejamento</h1>
+  <p>Na 99/DiDi, desenvolvi com outras áreas o processo que liga planejamento anual, dimensionamento de pessoas e custo em Customer Experience. Também automatizei o faturamento e os relatórios diários que mostram se o plano está sendo cumprido.</p></div>
 </header>
 <main>
 
 <style>
-#monitor{background:var(--card);padding-block:26px 60px}
+#projetos{background:var(--card);padding-top:44px}
+.flow{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}
+.flow a{display:block;height:100%;padding:16px 16px 18px;background:var(--bg);color:var(--ink);text-decoration:none}.flow a:hover{text-decoration:underline}
+.flow span{display:block;font-size:14px;line-height:1.4;margin-top:6px;color:var(--soft)}.flow b{display:block;font-weight:800;line-height:1.2}
+.flow .hub a{background:var(--band);color:#fff}.flow .hub span{color:#d9eef0}
+@media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr)}}
+.pj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr);gap:18px 52px;padding:34px 0;border-top:2px solid var(--ink)}
+.pj:first-of-type{margin-top:46px}.pj h3{font-size:clamp(23px,2.4vw,30px);line-height:1.1}.pj .q{margin-top:8px;font-weight:600}
+.pj dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px}.pj dt{font-weight:800;margin-bottom:6px}.pj dd{font-size:15.5px}.pj dd p+p{margin-top:8px}
+.pj .res dt{color:var(--teal)}.pj .res dd{font-weight:600}
+@media(max-width:1000px){.pj{grid-template-columns:minmax(0,1fr)}}@media(max-width:700px){.pj dl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projetos"><div class="w"><h2>Cinco projetos, uma cadeia de decisão</h2>
+  <p style="margin-top:12px;max-width:none">Cada projeto responde a uma pergunta da gestão e entrega o dado que o seguinte usa.</p>
+  <ol class="flow">
+    <li><a href="#capacity"><b>Capacity Planning</b><span>Quanto trabalho vem e quantas pessoas ele exige?</span></a></li>
+    <li><a href="#hcs"><b>Vendor &amp; Resource HCs</b><span>Quem atende, em qual fornecedor e canal?</span></a></li>
+    <li class="hub"><a href="#budget"><b>Budget Planning</b><span>Quanto isso custa no ano?</span></a></li>
+    <li><a href="#billing"><b>MVP CX Billing</b><span>Quanto deve ser cobrado de cada negócio?</span></a></li>
+    <li><a href="#d1"><b>WFM D-1</b><span>O dia de ontem seguiu o plano?</span></a></li>
+  </ol>
+
+  <article class="pj" id="budget"><div><h3>Budget Planning</h3><p class="q">Orçamento bottom-up de CX</p><p class="small soft" style="margin-top:10px">Planning &amp; Control, 2026. Com WFM, CX Ops e Service Delivery.</p></div>
+    <dl><div><dt>O desafio</dt><dd><p>O orçamento de CX depende de premissas que nascem em áreas diferentes: volume, produtividade, pessoas e preço. O dono de cada número e o caminho até o custo precisavam ficar claros.</p></dd></div>
+    <div><dt>O que fiz</dt><dd><p>Reestruturei o framework e o fluxo de informações do orçamento, consolidando os dados de WFM no mesmo processo.</p><p>Cada premissa tem uma área responsável, e o cálculo segue do volume às pessoas e das pessoas ao custo.</p></dd></div>
+    <div class="res"><dt>Impacto</dt><dd><p>Planejamento anual e capacidade passaram a usar um processo integrado, base para dimensionar pessoas e projetar custos.</p><p>A diretoria reconheceu mais organização, agilidade e confiabilidade no planejamento da área.</p></dd></div></dl></article>
+
+  <article class="pj" id="capacity"><div><h3>Capacity Planning</h3><p class="q">Modelo de capacidade do Delivery</p><p class="small soft" style="margin-top:10px">Google Sheets avançado: LET, FILTER, SUMIFS e buscas por chave</p></div>
+    <dl><div><dt>O desafio</dt><dd><p>Metas, realizado e previsão viviam em desenhos diferentes. A comparação cobria só parte dos indicadores, e um erro de fórmula podia passar sem ninguém notar.</p></dd></div>
+    <div><dt>O que fiz</dt><dd><p>Coloquei as visões no mesmo desenho e com a mesma chave, alimentadas por catálogos de regras: 347 para o realizado e 19 para as metas.</p><p>Corrigi 9 blocos de fórmulas, criei alarmes por aba e documentei em português e inglês.</p></dd></div>
+    <div class="res"><dt>Impacto</dt><dd><p>A comparação entre meta, realizado e previsão ficou direta, linha a linha.</p><p>Se alguém digita sobre uma fórmula, o painel central acusa na hora. <a href="#planejamento">Veja o tipo de erro que isso evita</a>.</p></dd></div></dl></article>
+
+  <article class="pj" id="hcs"><div><h3>Vendor &amp; Resource HCs</h3><p class="q">Quadro de pessoas por fornecedor</p><p class="small soft" style="margin-top:10px">Parceiros de atendimento (BPO), canais e públicos</p></div>
+    <dl><div><dt>O desafio</dt><dd><p>O total de pessoas não basta para decidir. É preciso saber em qual fornecedor, canal e público a capacidade está, com o mesmo critério para todos.</p></dd></div>
+    <div><dt>O que fiz</dt><dd><p>Estruturei a visão de headcount por fornecedor, canal e público, com uma regra única para converter horas pagas em pessoas.</p><p>Corrigi rótulos e chaves duplicadas que atrapalhavam a leitura por fornecedor.</p></dd></div>
+    <div class="res"><dt>Impacto</dt><dd><p>Fornecedores comparáveis entre si e uma base de pessoas que conversa com a capacidade e com a referência de preço usada no custo.</p></dd></div></dl></article>
+
+  <article class="pj" id="billing"><div><h3>MVP CX Billing</h3><p class="q">Faturamento de CX automatizado</p><p class="small soft" style="margin-top:10px">Google Sheets e Apps Script</p></div>
+    <dl><div><dt>O desafio</dt><dd><p>Cobrar o serviço de CX de diferentes regiões e negócios exige cruzar contrato, mês e tabela de preço, e explicar o valor a quem recebe.</p></dd></div>
+    <div><dt>O que fiz</dt><dd><p>Desenvolvi o processo de ponta a ponta: mapeamento dos dados, cálculo pela tabela de preço vigente, geração dos recibos e envio por e-mail.</p></dd></div>
+    <div class="res"><dt>Impacto</dt><dd><p>Processo integralmente automatizado, com mais eficiência, transparência e padronização para os negócios atendidos.</p></dd></div></dl></article>
+
+  <article class="pj" id="d1"><div><h3>WFM D-1</h3><p class="q">Previsto x realizado, todo dia</p><p class="small soft" style="margin-top:10px">Python, SFTP, Excel e Power Query</p></div>
+    <dl><div><dt>O desafio</dt><dd><p>Os painéis de Fintech, Food e Mobility dependiam de baixar arquivos e atualizar planilhas à mão, todos os dias.</p></dd></div>
+    <div><dt>O que fiz</dt><dd><p>Criei a rotina que baixa os arquivos, valida o dado, atualiza os painéis e escreve os destaques do dia. Liderei a automação dos relatórios táticos e operacionais de WFM.</p></dd></div>
+    <div class="res"><dt>Impacto</dt><dd><p>Principais KPIs 100% automatizados. O time saiu da rotina manual para analisar desvios e montar planos de ação. <a href="#monitor">Teste o monitor</a>.</p></dd></div></dl></article>
+  <p class="small soft" style="border-top:2px solid var(--ink);padding-top:16px;max-width:none">Os resultados de Budget Planning, MVP CX Billing e WFM D-1 constam nas <a href="#recomendacoes">cartas de recomendação</a> da liderança.</p>
+</div></section>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(250px,1fr) minmax(0,2.4fr);gap:28px 52px;margin-top:24px}@media(max-width:900px){.sim{grid-template-columns:minmax(0,1fr)}}
+.sim .lim label{font-size:15px;margin-top:12px}.sim .lim output{font-weight:800}
+.sk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.sk3 b{display:block;font-size:clamp(25px,3vw,38px);font-weight:800;line-height:1.1;letter-spacing:-.02em}.sk3 span{font-size:14px;display:block}@media(max-width:480px){.sk3{gap:12px}.sk3 b{font-size:21px}}
+.br{margin-top:12px}.br div{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 92px;gap:12px;align-items:center;padding:5px 0;font-size:15px}.br i{display:block;height:20px;background:var(--teal);border-radius:2px;min-width:2px}.br i.up{background:var(--claret)}.br i.dn{background:var(--ok)}.br i.t{background:var(--ink)}.br b{text-align:right}
+@media(max-width:480px){.br div{grid-template-columns:96px minmax(0,1fr) 80px;gap:8px;font-size:14px}}
+#vt{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}#vt th,#vt td{text-align:right;padding:9px 6px;border-top:1px solid var(--line)}#vt th:first-child{text-align:left}#vt thead th{font-size:14px;border:0}#vt .f{color:var(--claret);font-weight:800}@media(max-width:480px){#vt,#vt thead th{font-size:13px}#vt th,#vt td{padding:9px 3px}#vt tbody th{white-space:nowrap}}
+#dec{margin-top:22px;padding:14px 16px;border-radius:4px;background:var(--band);color:#fff;font-weight:600;line-height:1.45;max-width:none}
+</style>
+<section id="simulador"><div class="w"><h2>Mude uma premissa e veja o orçamento reagir</h2>
+  <p style="margin-top:12px">Um modelo reduzido da lógica de capacidade, pessoas e custo. A ponte mostra quanto cada premissa explica do desvio e sempre fecha com o total. <span class="soft">Fornecedores, volumes, preços e câmbio são fictícios.</span></p>
+  <div class="btns" id="sc" role="group" aria-label="Cenário" style="margin-top:18px"></div>
+  <div class="sim"><div class="lim"><h3>Premissas do mês</h3>
+    <label for="p0">Pedidos (mil)<output id="q0"></output><input type="range" id="p0" min="1500" max="2600" step="20"></label>
+    <label for="p1">Contatos a cada 100 pedidos<output id="q1"></output><input type="range" id="p1" min="4" max="8" step="0.1"></label>
+    <label for="p2">Tempo por contato (min)<output id="q2"></output><input type="range" id="p2" min="6" max="11" step="0.1"></label>
+    <label for="p3">Ocupação do time<output id="q3"></output><input type="range" id="p3" min="70" max="90" step="1"></label>
+    <label for="p4">Dólar (R$)<output id="q4"></output><input type="range" id="p4" min="4" max="6.5" step="0.05"></label></div>
+  <div><div class="sk3 num" id="sk"></div>
+    <h3 style="margin-top:26px">Do orçamento ao novo custo, em R$ mil</h3><div class="br num" id="br"></div>
+    <h3 style="margin-top:26px">Pessoas por fornecedor</h3><table id="vt" class="num"></table>
+    <p id="dec" role="status"></p></div></div>
+  <p class="small soft" style="margin-top:16px;max-width:none">Pessoas = pedidos × contatos por pedido × tempo ÷ (ocupação × 140 horas por mês), arredondadas para cima por fornecedor. O custo usa a fração exata. Os efeitos da ponte são calculados na ordem mostrada.</p>
+</div></section>
+
+<style>
+#monitor{background:var(--card)}
 .ctl{display:grid;gap:8px;margin-bottom:18px}
 .mon{display:grid;grid-template-columns:minmax(270px,1fr) minmax(0,2.3fr);gap:28px 36px}
 @media(max-width:900px){.mon{grid-template-columns:minmax(0,1fr)}}
@@ -52,8 +127,8 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{o
 .lim label{display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:14px;margin-top:6px}.lim input{grid-column:1/-1;width:100%;height:32px;accent-color:var(--teal);margin:0}
 </style>
 <section id="monitor"><div class="w">
-  <div class="ctl"><h2>Tente publicar um arquivo com defeito</h2>
-  <p>Este é o princípio do monitor diário que criei na 99/DiDi: o arquivo só chega ao painel se passar nas checagens. Escolha o arquivo que “chegou” hoje. <span class="soft">Dados e negócios fictícios; a validação e os cálculos rodam de verdade nesta página.</span></p>
+  <div class="ctl"><h2>WFM D-1: tente publicar um arquivo com defeito</h2>
+  <p>No monitor diário que criei na 99/DiDi, o arquivo só chega ao painel se passar nas checagens. Escolha o arquivo que “chegou” hoje. <span class="soft">Dados e negócios fictícios; a validação e os cálculos rodam de verdade nesta página.</span></p>
   <div class="btns" id="cen" role="group" aria-label="Arquivo recebido"></div></div>
   <div class="mon">
     <div><div id="ver" class="verd" role="status"></div><ul class="chk" id="chk"></ul><p class="small soft" id="arq" style="padding-top:8px"></p></div>
@@ -75,7 +150,7 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{o
 .facts{display:grid;gap:16px;margin-top:24px}.facts div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:baseline}.facts b{font-size:38px;font-weight:800;line-height:1;color:var(--teal);letter-spacing:-.03em}
 </style>
 <section><div class="w case">
-  <div><h2>De um app que travava a uma rotina que roda sozinha</h2>
+  <div><h2>WFM D-1 por dentro: de um app que travava a uma rotina que roda sozinha</h2>
     <div class="facts"><div><b>4</b><span>painéis em Excel atualizados em sequência, todos os dias</span></div><div><b>9</b><span>checagens antes de o arquivo de resultados ir para produção</span></div><div><b>11</b><span>regras que escrevem os destaques do dia por negócio</span></div></div>
     <p class="small soft" style="margin-top:22px">Python, SFTP, Excel e Power Query, Agendador de Tarefas do Windows, HTML</p></div>
   <ol class="steps">
@@ -112,12 +187,12 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{o
 .pl ul{padding-left:20px;margin-top:14px}.pl li{margin-bottom:10px}
 </style>
 <section id="planejamento"><div class="w">
-  <h2>O total batia. As pessoas necessárias, não.</h2>
+  <h2>Capacity Planning: o total batia, as pessoas necessárias não</h2>
   <div class="pl">
     <div><p>Em uma planilha de planejamento de capacidade do Delivery, achei blocos que calculavam por canal enquanto o rótulo dizia segmento. O exemplo desta seção reproduz esse tipo de erro: linha e coluna trocadas. O total de contatos continua certo, por isso ninguém percebe.</p>
-      <h3 style="margin-top:24px">O que entreguei na planilha real</h3>
-      <ul><li>9 blocos de fórmulas e 5 grupos de rótulos corrigidos, até o cálculo de produtividade.</li><li>Previsto, realizado e metas no mesmo desenho e com a mesma chave, ligados por catálogos de regras (347 para o realizado, 19 para as metas).</li><li>Um alarme por aba: se alguém digita sobre uma fórmula, o painel central acusa na hora.</li><li>Documentação em português e inglês e uma lista aberta do que ainda dependia de definição.</li></ul>
-      <p class="small soft" style="margin-top:16px">Google Sheets avançado: LET, FILTER, SUMIFS e buscas por chave</p></div>
+      <h3 style="margin-top:24px">Por que isso importa</h3>
+      <p style="margin-top:8px">Quem confere só o total aprova a planilha. O dimensionamento sai errado, e o erro segue para o orçamento.</p>
+      <p style="margin-top:12px">Por isso o modelo real ganhou uma chave única por linha, regras em catálogo e um alarme por aba. A revisão terminou sem nenhuma fórmula com erro e com uma lista aberta do que ainda dependia de definição das áreas.</p></div>
     <div><div class="btns" id="tg" role="group" aria-label="Versão da fórmula"><button data-v="0" aria-pressed="true">Fórmula com erro</button><button data-v="1" aria-pressed="false">Fórmula corrigida</button></div>
       <table id="mx" class="num"></table>
       <div class="big num"><div><b id="b1"></b>contatos no mês</div><div><b id="b2"></b>pessoas necessárias</div></div>
@@ -160,8 +235,8 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{o
 <section id="trajetoria"><div class="w"><h2>Do atendimento ao planejamento, sempre perto da operação</h2>
   <div class="tl" id="tl"></div>
   <div class="two"><div><h3>Ferramentas e onde usei</h3><table class="sk"><tbody>
-    <tr><th scope="row">Excel e Power Query</th><td>Painéis diários de previsto contra realizado, com histórico por negócio</td></tr>
-    <tr><th scope="row">Google Sheets e Apps Script</th><td>Planejamento de capacidade, relatórios recorrentes e o faturamento de CX, que cruza contrato, mês e tabela de preço</td></tr>
+    <tr><th scope="row">Excel e Power Query</th><td>WFM D-1: painéis diários de previsto contra realizado, com histórico por negócio</td></tr>
+    <tr><th scope="row">Google Sheets e Apps Script</th><td>Budget Planning, Capacity Planning, headcount por fornecedor e MVP CX Billing</td></tr>
     <tr><th scope="row">Python</th><td>Análise de dados, download por SFTP, validação, indicadores e atualização dos painéis</td></tr>
     <tr><th scope="row">SQL</th><td>Em uso no trabalho desde o início na 99/DiDi, em junho de 2022</td></tr>
     <tr><th scope="row">Power BI</th><td>Painéis de desempenho do atendimento na DHL</td></tr>
@@ -172,7 +247,7 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{o
 </main>
 <footer id="contato" style="background:var(--band);color:#fff;padding-block:52px"><div class="w"><h2>Vamos conversar</h2>
   <p style="margin-top:16px;font-size:18px"><a style="color:#fff" href="mailto:lcsrodr1gues@icloud.com">lcsrodr1gues@icloud.com</a><br><a style="color:#fff" href="https://www.linkedin.com/in/lucas-rodrigues-341a36176">linkedin.com/in/lucas-rodrigues-341a36176</a><br>São Paulo, SP</p>
-  <p class="small" style="margin-top:24px;color:#d9eef0">As demonstrações usam dados fictícios. Este portfólio não mostra bases, volumes nem metas de empresas em que trabalhei.</p></div></footer>
+  <p class="small" style="margin-top:24px;color:#d9eef0">As demonstrações usam dados fictícios. Este portfólio não mostra bases, volumes, preços, metas nem fornecedores das empresas em que trabalhei.</p></div></footer>
 
 <script>{
 const $=i=>document.getElementById(i),nf=(n,d=0)=>n.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d}),sg=(n,d=1)=>(n>0?'+':n<0?'−':'')+nf(Math.abs(n),d);
@@ -258,10 +333,33 @@ function matriz(){
   $('mt').textContent=ok?`Mesmo total de contatos, mas a operação precisa de ${nf(Math.abs(d))} pessoas ${d>0?'a mais':'a menos'} do que a versão com erro indicava.`:'As células claras estão erradas, e o total geral não denuncia nada. Clique em “Fórmula corrigida”.';
 }
 $('tg').onclick=e=>{const b=e.target.closest('button');if(b){ok=+b.dataset.v;matriz()}};
+// ---------- simulador de orçamento ----------
+const PB=[2000,6,8,80,5],HP=140,FORN=[['Fornecedor A',.45,5200,0,66],['Fornecedor B',.35,4900,0,51],['Fornecedor C',.2,1100,1,30]];
+const PN=['Volume de pedidos','Contatos por pedido','Tempo por contato','Ocupação','Dólar'];
+const SCN=[['Orçamento',PB],['Volume 15% maior',[2300,6,8,80,5]],['Atendimento mais longo',[2000,6,9,80,5]],['Dólar mais caro',[2000,6,8,80,6]],['Tudo junto',[2300,6.4,8.8,82,5.6]]];
+let P=[...PB];
+const fte=p=>p[0]*1000*p[1]/100*p[2]/60/(p[3]/100*HP),cus=p=>FORN.reduce((a,f)=>a+fte(p)*f[1]*f[2]*(f[3]?p[4]:1),0),mil=v=>Math.round(v/1000),teto=v=>Math.ceil(v-1e-9);
+$('sc').innerHTML=SCN.map((c,i)=>`<button data-i="${i}">${c[0]}</button>`).join('');
+function simular(){
+  [...$('sc').children].forEach((b,i)=>b.setAttribute('aria-pressed',SCN[i][1].every((v,k)=>Math.abs(v-P[k])<1e-9)));
+  P.forEach((v,i)=>{$('p'+i).value=v;$('q'+i).textContent=[nf(v),nf(v,1),nf(v,1),nf(v)+'%',nf(v,2)][i]});
+  const pas=[mil(cus(PB))],q=[...PB];P.forEach((v,i)=>{q[i]=v;pas.push(mil(cus(q)))});
+  const b0=pas[0],b1=pas[5],ef=PN.map((n,i)=>[n,pas[i+1]-pas[i]]),vis=ef.filter(e=>e[1]),mx=Math.max(...pas)*1.01,mn=0,x=v=>100*(v-mn)/(mx-mn);
+  let cc=0;const L=FORN.map(f=>{const n=teto(fte(P)*f[1]),ca=cc;cc+=fte(P)*f[1]*f[2]*(f[3]?P[4]:1);return{n:f[0],nec:n,con:f[4],g:f[4]-n,c:mil(cc)-mil(ca)}}),nec=L.reduce((a,l)=>a+l.nec,0),con=L.reduce((a,l)=>a+l.con,0),dv=100*(b1/b0-1);
+  const k=(a,b,c,bad)=>`<div><span>${a}</span><b>${b}</b><span class="${bad?'s-Erro':'soft'}">${c}</span></div>`;
+  $('sk').innerHTML=k('Contatos',nf(P[0]*10*P[1]),'no mês')+k('Pessoas',nf(nec),nf(con)+' contratadas',nec>con)+k('Custo','R$ '+nf(b1)+' mil',Math.abs(dv)<.05?'igual ao orçamento':sg(dv)+'% do orçamento',dv>=.05);
+  let ac=b0;const bar=(n,a,b,c,t)=>`<div><span>${n}</span><span><i class="${c}" style="margin-left:${x(Math.min(a,b))}%;width:${Math.abs(x(a)-x(b))}%"></i></span><b>${t}</b></div>`;
+  $('br').innerHTML=bar('Orçamento',mn,b0,'t',nf(b0))+vis.map(e=>{const a=ac;ac+=e[1];return bar(e[0],a,ac,e[1]>0?'up':'dn',sg(e[1],0))}).join('')+bar('Novo custo',mn,b1,'t',nf(b1));
+  $('vt').innerHTML='<thead><tr><th scope="col">Fornecedor</th><th scope="col">Necessárias</th><th scope="col">Contratadas</th><th scope="col">Saldo</th><th scope="col">R$ mil</th></tr></thead><tbody>'+L.map(l=>`<tr><th scope="row">${l.n}</th><td>${nf(l.nec)}</td><td>${nf(l.con)}</td><td class="${l.g<0?'f':''}">${l.g?sg(l.g,0):'0'}</td><td>${nf(l.c)}</td></tr>`).join('')+'</tbody>';
+  const ft=L.filter(l=>l.g<0),pr=[...vis].sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]))[0];
+  $('dec').textContent=(ft.length?'Faltam pessoas: '+ft.map(l=>l.n+' ('+nf(-l.g)+')').join(', ')+'.':'O quadro contratado cobre a demanda.')+' '+(vis.length?`O que mais mexe no custo é ${pr[0].toLowerCase()}, com ${sg(pr[1],0)} mil reais. ${dv<.05?'O custo fica dentro do orçamento.':ft.length?'A decisão é contratar, redistribuir entre fornecedores ou rever a premissa.':'Não falta gente: a conversa é sobre preço e premissa, não sobre contratar.'}`:'O custo está no orçamento. Mude uma premissa para ver o efeito.');
+}
+$('sc').onclick=e=>{const b=e.target.closest('button');if(b){P=[...SCN[+b.dataset.i][1]];simular()}};
+P.forEach((_,i)=>$('p'+i).oninput=e=>{P[i]=+e.target.value;simular()});
 // ---------- trajetória ----------
 const m=(a,b)=>(a-2018)*12+b-1,fim=m(2026,12);
-$('tl').innerHTML=[['99/DiDi','Analista Sênior, Planning & Control e WFM','abr/2026 a nov/2026',m(2026,4),m(2026,12),'Respondi pelos dados e relatórios de Planning & Control. Automatizei o faturamento de CX, reestruturei o fluxo do orçamento e desenvolvi, com outras equipes, o processo que liga planejamento anual, dimensionamento de pessoal e custos.'],['99/DiDi','Analista de WFM','jan/2024 a mar/2026',m(2024,1),m(2026,4),'Criei e mantive painéis e relatórios de WFM, automatizei a consolidação e a validação dos dados com Python e Apps Script e fui o ponto focal de dados e relatórios da área.'],['99/DiDi','Analista de CX e Relacionamento','jun/2022 a jan/2024',m(2022,6),m(2024,1),'Fiz a ponte entre parceiros de atendimento (BPO), supervisores, WFM e Dados. Cuidei dos relatórios de eficiência das equipes e automatizei controles com Excel, Google Sheets e Apps Script.'],['DHL Express','Analista Júnior de Suporte ao Atendimento','set/2020 a mai/2022',m(2020,9),m(2022,6),'Acompanhei o desempenho dos agentes de atendimento, atualizei e automatizei os painéis da área em Power BI, preparei o relatório mensal para o escritório regional e apresentei resultados à alta gestão.'],['DHL Express','Assistente Administrativo','ago/2019 a set/2020',m(2019,8),m(2020,9),'Atualizei indicadores, inseri o planejamento no sistema de WFM e acompanhei os KPIs do dia em tempo real. Também acompanhei clientes de alto volume e resolvi problemas de transporte com as filiais.'],['DHL Express','Jovem Aprendiz','mar/2018 a nov/2018',m(2018,3),m(2018,12),'Apoiei a central de atendimento com pagamentos de clientes, emissão de conhecimentos aéreos e controle de planilhas de pagamentos e coletas.']].map(x=>`<div><p class="cg"><strong>${x[1].replace('&','&amp;')}</strong><span>${x[0]}, ${x[2]}</span></p><i class="${x[0]==='99/DiDi'?'':'d'}" style="margin-left:${100*x[3]/fim}%;width:${100*(x[4]-x[3])/fim}%"></i><p class="fn">${x[5].replace('&','&amp;')}</p></div>`).join('');
-const start=d=>{if(d&&d.S){S=d.S;ok=d.ok;['l1','l2','l3'].forEach((i,j)=>$(i).value=d.l[j])}render();matriz()};
-const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,ok,l:['l1','l2','l3'].map(i=>$(i).value)}));hot?.ready?hot.ready(start):start(hot?.data);
+$('tl').innerHTML=[['99/DiDi','Analista Sênior, Planning & Control e WFM','abr/2026 a nov/2026',m(2026,4),m(2026,12),'Respondi pelos dados e relatórios de Planning & Control. Reestruturei o Budget Planning, automatizei o CX Billing e evoluí o Capacity Planning. Desenvolvi, com outras equipes, o processo que liga planejamento anual, dimensionamento de pessoas e custos.'],['99/DiDi','Analista de WFM','jan/2024 a mar/2026',m(2024,1),m(2026,4),'Criei e mantive painéis e relatórios de WFM, automatizei a consolidação e a validação dos dados com Python e Apps Script e fui o ponto focal de dados e relatórios da área.'],['99/DiDi','Analista de CX e Relacionamento','jun/2022 a jan/2024',m(2022,6),m(2024,1),'Fiz a ponte entre parceiros de atendimento (BPO), supervisores, WFM e Dados. Cuidei dos relatórios de eficiência das equipes e automatizei controles com Excel, Google Sheets e Apps Script.'],['DHL Express','Analista Júnior de Suporte ao Atendimento','set/2020 a mai/2022',m(2020,9),m(2022,6),'Acompanhei o desempenho dos agentes de atendimento, atualizei e automatizei os painéis da área em Power BI, preparei o relatório mensal para o escritório regional e apresentei resultados à alta gestão.'],['DHL Express','Assistente Administrativo','ago/2019 a set/2020',m(2019,8),m(2020,9),'Atualizei indicadores, inseri o planejamento no sistema de WFM e acompanhei os KPIs do dia em tempo real. Também acompanhei clientes de alto volume e resolvi problemas de transporte com as filiais.'],['DHL Express','Jovem Aprendiz','mar/2018 a nov/2018',m(2018,3),m(2018,12),'Apoiei a central de atendimento com pagamentos de clientes, emissão de conhecimentos aéreos e controle de planilhas de pagamentos e coletas.']].map(x=>`<div><p class="cg"><strong>${x[1].replace('&','&amp;')}</strong><span>${x[0]}, ${x[2]}</span></p><i class="${x[0]==='99/DiDi'?'':'d'}" style="margin-left:${100*x[3]/fim}%;width:${100*(x[4]-x[3])/fim}%"></i><p class="fn">${x[5].replace('&','&amp;')}</p></div>`).join('');
+const start=d=>{if(d&&d.S){S=d.S;ok=d.ok;['l1','l2','l3'].forEach((i,j)=>$(i).value=d.l[j]);if(d.P)P=d.P}render();matriz();simular()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,ok,P,l:['l1','l2','l3'].map(i=>$(i).value)}));hot?.ready?hot.ready(start):start(hot?.data);
 const ro=new ResizeObserver(draw);ro.observe($('ch'));
 }</script></body></html>
